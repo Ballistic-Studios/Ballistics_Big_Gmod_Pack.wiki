@@ -13,7 +13,20 @@ Firstly make sure all the switches are in the start position as seen here.
 {{https://media.discordapp.net/attachments/752628811685953636/906299100738232320/unknown.png?width=674&height=584|Run / Stop in the run position}}
 
 
-Start
+
+----
 
 
 
+Next type .autostart1 in chat to start the locomotive.
+
+Flip all the control stand switches to on, slot the reverser into the reverser hole, and turn on the ditchlights and headlights.
+
+
+
+----
+
+
+
+
+**Configuring the brakes / ICE Controls**
