@@ -30,3 +30,10 @@ Flip all the control stand switches to on, slot the reverser into the reverser h
 
 
 **Configuring the brakes / ICE Controls**
+
+
+----
+
+
+
+To use the Integrated Cab Electronic system "ICE" 
