@@ -53,3 +53,18 @@ The first screen on the left has all the information you need for running the lo
 To select the buttons on the bottom of the "ICE" control panel you can use the commands .OB{NUM} and .MB{NUM} to choose which button you want. .OB and .MB correspond to the Left and Right screens respectively as seen here.
  
 {{https://cdn.discordapp.com/attachments/752628811685953636/906341956110659594/unknown.png|Panels with controls}}
+
+
+----
+
+Setting Up Brakes
+
+
+----
+
+Before you run this unit you must first set up the brakes in the lead unit. This is not hard but if you don't follow these steps you may mess something up.
+First you'll want to type .mb7 in chat to access the brake settings.
+{{https://media.discordapp.net/attachments/752628811685953636/906392739992707143/unknown.png?width=758&height=584|Brake Menu}}
+Secondly you'll need to press .MB3, .MB4, .MB7, .MB1 in that order.
+{{https://media.discordapp.net/attachments/752628811685953636/906392673148076052/unknown.png?width=1080&height=360|Brake setup order}}
+That's it, you're ready to run your unit.
