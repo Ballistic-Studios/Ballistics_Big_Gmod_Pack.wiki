@@ -29,11 +29,24 @@ Flip all the control stand switches to on, slot the reverser into the reverser h
 
 
 
-**Configuring the brakes / ICE Controls**
+**ICE Controls**
 
 
 ----
 
 
 
-To use the Integrated Cab Electronic system "ICE" 
+To use the Integrated Cab Electronic system "ICE" you must first know all the commands to use it.
+This system developed by Chessie Computer arcuately recreates the EMD Integrated Cab Electronics system used on many modern emd locomotives.
+This variation is based off of the Conrail SD80MAC hence why it shows CONRAIL at the top of the screen*1. 
+
+
+----
+
+**Knowing your way around**
+
+
+----
+The first screen on the left has all the information you need for running the locomotive. Such things include Brakes, Speedometer, Airbrake Status, Tractive Effort, Throttle and Reverser positions, and many more things. All of this has been laid out to you on the diagram shown below. 
+{{https://media.discordapp.net/attachments/752628811685953636/906346002104078376/unknown.png?width=753&height=584|THE diagram}}
+
